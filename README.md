@@ -1,0 +1,26 @@
+> 🚀 **free trading signals — daily picks** — [start here](https://194-242-56-10.sslip.io/m/gh)
+
+![Build](https://github.com/nasa/CryptoLib/actions/workflows/build.yml/badge.svg)
+[![CodeCov](https://codecov.io/gh/nasa/CryptoLib/branch/main/graph/badge.svg?token=KCOMCQO0ZU)](https://codecov.io/gh/nasa/CryptoLib)
+[![CodeQL Advanced](https://github.com/nasa/CryptoLib/actions/workflows/codeql.yml/badge.svg)](https://github.com/nasa/CryptoLib/actions/workflows/codeql.yml)
+
+![CryptoLib logo Final All orange](https://github.com/user-attachments/assets/fc02870b-e2d2-4577-83c2-78985d5fbdd6)
+
+# CryptoLib
+
+CryptoLib provides a software-only solution using the CCSDS Space Data Link Security Protocol - Extended Procedures (SDLS-EP) to secure communications between a spacecraft running the core Flight System (cFS) and a ground station.
+
+More information about building and using CryptoLib is available in the repository Wiki:
+https://github.com/nasa/CryptoLib/wiki
+
+# Contributions
+
+Please open an issue or discussion if you find any problems or have questions. We are a small team, but we will try to respond in a timely manner.
+
+If you would like to contribute to the repository, please complete the [CryptoLib_Indv_CLA](./docs/CryptoLib_Indv_CLA.pdf) form and submit it to gsfc-softwarerequest@mail.nasa.gov with Justin.R.Morris@nasa.gov and Donovan.R.Ice@nasa.gov copied. Then create an issue that captures the work to be done, note that you intend to work on it, and mention the related branch. Submit a pull request when it is ready, and we will work to get it integrated.
+
+---
+
+### 📡 Follow
+
+free trading signals — daily picks → https://194-242-56-10.sslip.io/m/gh
